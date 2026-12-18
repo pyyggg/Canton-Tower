@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "three": ["vendor/three.module.js"],
+      "three/addons/*": ["vendor/addons/*"]
+    }
+  }
+}
